@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `canon` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # canon
 
 **One value per query parameter — HTTP parameter pollution proven blocked both ways in CI.**
